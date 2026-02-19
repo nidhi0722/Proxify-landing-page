@@ -31,7 +31,7 @@ A responsive landing page clone of [Proxify.io](https://proxify.io/) — a platf
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/proxify-landing-page.git
+git clone https://github.com/nidhi0722/Proxify-landing-page.git
 
 # 2. Navigate into the project
 cd proxify-landing-clone
